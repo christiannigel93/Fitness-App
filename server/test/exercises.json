@@ -1,0 +1,1047 @@
+[
+ {
+  "id": 1,
+  "name": "Knee Push-up",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 2,
+  "name": "Incline Push-up",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 3,
+  "name": "Push-up",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 4,
+  "name": "Decline Push-up",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 5,
+  "name": "Archer Push-up",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 6,
+  "name": "Dumbbell Floor Press",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Dumbbell Bench Press",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Dumbbell Fly",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Barbell Bench Press",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "barbell",
+   "bench"
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Incline Barbell Bench Press",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": [
+   "barbell",
+   "bench"
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Band Chest Press",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Machine Chest Press",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Cable Crossover",
+  "muscle_group": "chest",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Superman Hold",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 15,
+  "name": "Inverted Row",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "pullup_bar"
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Chin-up",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "pullup_bar"
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Pull-up",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": [
+   "pullup_bar"
+  ]
+ },
+ {
+  "id": 18,
+  "name": "One-arm Dumbbell Row",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Bent-over Dumbbell Row",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Barbell Row",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "barbell"
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Deadlift",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": [
+   "barbell"
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Band Row",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Band Pull-apart",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Doorframe Row",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 25,
+  "name": "Prone Snow Angel",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 26,
+  "name": "Lat Pulldown",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Seated Cable Row",
+  "muscle_group": "back",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Prone Y-T-W Raise",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 29,
+  "name": "Pike Push-up",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 30,
+  "name": "Dumbbell Shoulder Press",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Arnold Press",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Lateral Raise",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Barbell Overhead Press",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": [
+   "barbell"
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Band Overhead Press",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Band Face Pull",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Machine Shoulder Press",
+  "muscle_group": "shoulders",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Bodyweight Squat",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 38,
+  "name": "Walking Lunge",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 39,
+  "name": "Wall Sit",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 40,
+  "name": "Bulgarian Split Squat",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 41,
+  "name": "Pistol Squat",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 42,
+  "name": "Step-up",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "bench"
+  ]
+ },
+ {
+  "id": 43,
+  "name": "Goblet Squat",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Dumbbell Lunge",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 45,
+  "name": "Barbell Back Squat",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": [
+   "barbell"
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Front Squat",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": [
+   "barbell"
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Leg Press",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Leg Extension",
+  "muscle_group": "quads",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 49,
+  "name": "Bodyweight Good Morning",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 50,
+  "name": "Single-leg Romanian Deadlift",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 51,
+  "name": "Sliding Leg Curl",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 52,
+  "name": "Band Good Morning",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 53,
+  "name": "Band Leg Curl",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 54,
+  "name": "Dumbbell Romanian Deadlift",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 55,
+  "name": "Barbell Romanian Deadlift",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "barbell"
+  ]
+ },
+ {
+  "id": 56,
+  "name": "Kettlebell Swing",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "kettlebell"
+  ]
+ },
+ {
+  "id": 57,
+  "name": "Nordic Hamstring Curl",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 58,
+  "name": "Lying Leg Curl",
+  "muscle_group": "hamstrings",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Glute Bridge",
+  "muscle_group": "glutes",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 60,
+  "name": "Single-leg Glute Bridge",
+  "muscle_group": "glutes",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 61,
+  "name": "Band Lateral Walk",
+  "muscle_group": "glutes",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 62,
+  "name": "Dumbbell Hip Thrust",
+  "muscle_group": "glutes",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ]
+ },
+ {
+  "id": 63,
+  "name": "Barbell Hip Thrust",
+  "muscle_group": "glutes",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "barbell",
+   "bench"
+  ]
+ },
+ {
+  "id": 64,
+  "name": "Towel Curl (isometric)",
+  "muscle_group": "biceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 65,
+  "name": "Dumbbell Curl",
+  "muscle_group": "biceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 66,
+  "name": "Hammer Curl",
+  "muscle_group": "biceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 67,
+  "name": "Barbell Curl",
+  "muscle_group": "biceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "barbell"
+  ]
+ },
+ {
+  "id": 68,
+  "name": "Band Curl",
+  "muscle_group": "biceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 69,
+  "name": "Cable Curl",
+  "muscle_group": "biceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 70,
+  "name": "Floor Triceps Dip",
+  "muscle_group": "triceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 71,
+  "name": "Bench Dip",
+  "muscle_group": "triceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bench"
+  ]
+ },
+ {
+  "id": 72,
+  "name": "Diamond Push-up",
+  "muscle_group": "triceps",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 73,
+  "name": "Overhead Dumbbell Extension",
+  "muscle_group": "triceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 74,
+  "name": "Close-grip Bench Press",
+  "muscle_group": "triceps",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "barbell",
+   "bench"
+  ]
+ },
+ {
+  "id": 75,
+  "name": "Band Triceps Pushdown",
+  "muscle_group": "triceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 76,
+  "name": "Cable Triceps Pushdown",
+  "muscle_group": "triceps",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 77,
+  "name": "Plank",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 78,
+  "name": "Side Plank",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 79,
+  "name": "Dead Bug",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 80,
+  "name": "Bicycle Crunch",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 81,
+  "name": "Russian Twist",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 82,
+  "name": "Hollow Body Hold",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 83,
+  "name": "Pallof Press",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ },
+ {
+  "id": 84,
+  "name": "Hanging Knee Raise",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": [
+   "pullup_bar"
+  ]
+ },
+ {
+  "id": 85,
+  "name": "Hanging Leg Raise",
+  "muscle_group": "core",
+  "type": "strength",
+  "difficulty": 3,
+  "is_compound": false,
+  "equipment": [
+   "pullup_bar"
+  ]
+ },
+ {
+  "id": 86,
+  "name": "Brisk Walk",
+  "muscle_group": "cardio",
+  "type": "cardio",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 87,
+  "name": "Jumping Jacks",
+  "muscle_group": "cardio",
+  "type": "cardio",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 88,
+  "name": "High Knees",
+  "muscle_group": "cardio",
+  "type": "cardio",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 89,
+  "name": "Treadmill Jog",
+  "muscle_group": "cardio",
+  "type": "cardio",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 90,
+  "name": "Stationary Bike",
+  "muscle_group": "cardio",
+  "type": "cardio",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 91,
+  "name": "Rowing Machine",
+  "muscle_group": "cardio",
+  "type": "cardio",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": [
+   "machines"
+  ]
+ },
+ {
+  "id": 92,
+  "name": "Mountain Climbers",
+  "muscle_group": "cardio",
+  "type": "hiit",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 93,
+  "name": "Jump Squats",
+  "muscle_group": "cardio",
+  "type": "hiit",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 94,
+  "name": "Skater Jumps",
+  "muscle_group": "cardio",
+  "type": "hiit",
+  "difficulty": 2,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 95,
+  "name": "Dumbbell Thrusters",
+  "muscle_group": "cardio",
+  "type": "hiit",
+  "difficulty": 2,
+  "is_compound": true,
+  "equipment": [
+   "dumbbells"
+  ]
+ },
+ {
+  "id": 96,
+  "name": "Burpees",
+  "muscle_group": "cardio",
+  "type": "hiit",
+  "difficulty": 3,
+  "is_compound": true,
+  "equipment": []
+ },
+ {
+  "id": 97,
+  "name": "Cat-Cow",
+  "muscle_group": "mobility",
+  "type": "mobility",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 98,
+  "name": "World's Greatest Stretch",
+  "muscle_group": "mobility",
+  "type": "mobility",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 99,
+  "name": "Hip Flexor Stretch",
+  "muscle_group": "mobility",
+  "type": "mobility",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 100,
+  "name": "Thoracic Rotation",
+  "muscle_group": "mobility",
+  "type": "mobility",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 101,
+  "name": "Hamstring Stretch",
+  "muscle_group": "mobility",
+  "type": "mobility",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": []
+ },
+ {
+  "id": 102,
+  "name": "Band Shoulder Dislocates",
+  "muscle_group": "mobility",
+  "type": "mobility",
+  "difficulty": 1,
+  "is_compound": false,
+  "equipment": [
+   "bands"
+  ]
+ }
+]
